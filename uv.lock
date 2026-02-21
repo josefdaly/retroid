@@ -1,0 +1,29 @@
+version = 1
+revision = 3
+requires-python = ">=3.8"
+
+[[package]]
+name = "pyxel"
+version = "2.6.6"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bb/87/5f481c68782baab45f1dc3c75b81a4b3aea81bd19bc0e511b1f1671af9c7/pyxel-2.6.6-cp38-abi3-macosx_10_12_x86_64.whl", hash = "sha256:ef87b62f834811cbc24143a397caf013c3cbd75c1bbf95251b417654b051f0e1", size = 7119061, upload-time = "2026-02-17T12:18:15.845Z" },
+    { url = "https://files.pythonhosted.org/packages/43/16/514861faef23a5e03cf6f347978fa7988240ce0c0adcd856a5056eb51e99/pyxel-2.6.6-cp38-abi3-macosx_11_0_arm64.whl", hash = "sha256:b2cc66d257b65cee4325f628862150f06543c204e34d6b04179e888a71e4cde1", size = 6857088, upload-time = "2026-02-17T12:18:17.344Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/3d/b50ec9092e187e543c04f6be8018d68ec8d4ab41267c3d1c74a74d4cb4fe/pyxel-2.6.6-cp38-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ab6ec36809dcff30fe291c9ff43f30061033783873bc7d6df35dd0dcd5717c8b", size = 6740855, upload-time = "2026-02-17T12:18:18.743Z" },
+    { url = "https://files.pythonhosted.org/packages/b2/81/84801f8e1bd9a2c5728ecd408d42227391e0776e7ab8be4bde82f8cb5f30/pyxel-2.6.6-cp38-abi3-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:fd9d2758e1e85d8714a571906e8775d9564a144a643da4fb0587ed48e5bcbf3f", size = 6754062, upload-time = "2026-02-17T12:18:19.944Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/b7/616f46f137f995e3b3fd61a2fdc699f39f24b49020e78e051aa29c58b06a/pyxel-2.6.6-cp38-abi3-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:69ea2b61f2936ce39ed73a44c05bb9934b83e5cc6c5ab3f9fb355723f0bde369", size = 7331228, upload-time = "2026-02-17T12:18:21.403Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/95/4ce47490e60a3398892f3d4ef1683fb698fde46ba352599791b0de496f0e/pyxel-2.6.6-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:2476a6b42b4487a03afcd3419a6110420a04d90571d410338586f0e26d9d3b70", size = 6926932, upload-time = "2026-02-17T12:18:22.695Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/d8/759bafa47c12c59866f890208907ce12d5c7b02d6a84976664a3b7543e3c/pyxel-2.6.6-cp38-abi3-win32.whl", hash = "sha256:ca4794335524b61327869bdf4288fa70c969f8f918c1d663cc441703155892c0", size = 6703418, upload-time = "2026-02-17T12:18:26.155Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/6a/a95c9208c7ad30ac828f42472f7183c0b42766f4410e469f1646da281445/pyxel-2.6.6-cp38-abi3-win_amd64.whl", hash = "sha256:b946fd344dd8a4c2aaf1558d39b347b7de6301a72beb06e7f6ed16fad1c1af79", size = 6878641, upload-time = "2026-02-17T12:18:23.968Z" },
+]
+
+[[package]]
+name = "pyxel-game"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "pyxel" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyxel", specifier = ">=2.6.6" }]
